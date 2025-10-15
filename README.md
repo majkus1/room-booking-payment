@@ -63,6 +63,19 @@ npm test
 npm test:watch
 ```
 
+## 💳 Payment Testing
+
+Use these Stripe test cards for payment testing:
+
+- **Success:** `4242 4242 4242 4242`
+- **Declined:** `4000 0000 0000 0002`
+- **Requires Authentication:** `4000 0025 0000 3155`
+
+**Test Details:**
+- Use any future expiry date (e.g., 12/25)
+- Use any 3-digit CVC (e.g., 123)
+- Use any ZIP code (e.g., 12345)
+
 ## 🏗️ Architecture
 
 - **SOLID Principles** - Clean, maintainable code
