@@ -1,0 +1,56 @@
+[33mcommit e0c63b4a3c1057af42f6b8b50133f8b028a3a117[m
+Author: majkus1 <lipkam420@gmail.com>
+Date:   Wed Oct 15 17:00:49 2025 +0200
+
+    first commit
+
+.cursorrules
+.env
+.eslintrc.json
+.gitignore
+README.md
+jest.config.js
+jest.setup.js
+next.config.ts
+package-lock.json
+package.json
+postcss.config.mjs
+prisma/schema.prisma
+scripts/seed.ts
+src/__tests__/bookingSchema.test.ts
+src/__tests__/bookingStore.test.ts
+src/__tests__/utils.test.ts
+src/app/api/bookings/[id]/status/route.ts
+src/app/api/bookings/route.ts
+src/app/api/hotels/[id]/route.ts
+src/app/api/hotels/route.ts
+src/app/api/payments/booking/[id]/route.ts
+src/app/api/payments/create-checkout-session/route.ts
+src/app/api/payments/webhook/route.ts
+src/app/api/webhooks/stripe/route.ts
+src/app/booking/cancel/page.tsx
+src/app/booking/success/page.tsx
+src/app/globals.css
+src/app/hotel/[id]/page.tsx
+src/app/layout.tsx
+src/app/page.tsx
+src/components/BookingCart.tsx
+src/components/BookingDialog.tsx
+src/components/Header.tsx
+src/components/Providers.tsx
+src/components/RoomCard.tsx
+src/components/RoomList.tsx
+src/config/supabase.ts
+src/config/theme.ts
+src/lib/bookingStatus.ts
+src/lib/email.ts
+src/lib/prisma.ts
+src/lib/stripe.ts
+src/schemas/bookingSchema.ts
+src/store/bookingStore.ts
+src/store/hotelsApi.ts
+src/store/index.ts
+src/types/index.ts
+src/utils/dateUtils.ts
+tailwind.config.ts
+tsconfig.json
