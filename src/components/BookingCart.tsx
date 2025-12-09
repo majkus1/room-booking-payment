@@ -132,7 +132,7 @@ export function BookingCart({ open, onClose }: BookingCartProps) {
         }
       }}
     >
-      <Box sx={{ width: 420, p: 2 }}>
+      <Box sx={{ p: 2 }}>
         {/* Header */}
         <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 2 }}>
           <Typography 
